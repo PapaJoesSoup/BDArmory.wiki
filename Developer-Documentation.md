@@ -48,10 +48,12 @@ weaponType
 * laser
 
 ###ModuleECMJammer
+
 * jammerStrength
+
 ### Ammo
 
-penetration
+*penetration
 
 
 
