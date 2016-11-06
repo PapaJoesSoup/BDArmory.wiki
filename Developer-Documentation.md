@@ -19,32 +19,32 @@ Starting some documentation around part modules / configs - scratch notes for no
 
 ### ModuleWeapon
 turretID 
-- 0/1 : Distinguishing turrets somehow, researching
+*  0/1 : Distinguishing turrets somehow, researching
 
-airDetonation
-airDetonationTiming
-maxHeat
-heatPerShot
-heatLoss
-shellScale
-bulletDrop
-hasRecoil
-onlyFireRange
-bulletMass
-bulletVelocity
+* airDetonation
+* airDetonationTiming
+* maxHeat
+* heatPerShot
+* heatLoss
+* shellScale
+* bulletDrop
+* hasRecoil
+* onlyFireRange
+* bulletMass
+* bulletVelocity
 
-maxDeviation
-maxEffectiveDistance
-maxTargetingRange
+* maxDeviation
+* maxEffectiveDistance
+* maxTargetingRange
 
-cannonShellPower
-cannonShellHeat
-cannonShellRadius
+* cannonShellPower
+* cannonShellHeat
+* cannonShellRadius
 
 weaponType
--cannon
--ballistic
--laser
+* cannon
+* ballistic
+* laser
 
 ### Ammo
 
