@@ -1,0 +1,20 @@
+Starting some documentation around part modules / configs - scratch notes for now - Gomker
+
+### Module Reference
+
+* ModuleWeapon
+* ModuleTurret
+* MissileTurret
+* MissileLauncher
+* RocketLauncher
+* ModuleRadar
+* ModuleTargetingCamera
+* BDModulePilotAI
+* ModuleWingCommander
+* CMDropper - Counter Measures
+* CFEnable - Ammunition
+* BDACategoryModule - Dummy module to help with categorizing parts
+
+turretID 
+- 0/1 : Distinguishing turrets somehow, researching
+
