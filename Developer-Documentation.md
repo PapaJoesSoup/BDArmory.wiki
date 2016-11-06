@@ -8,6 +8,7 @@ Starting some documentation around part modules / configs - scratch notes for no
 * MissileLauncher
 * RocketLauncher
 * ModuleRadar
+* ModuleECMJammer
 * ModuleTargetingCamera
 * BDModulePilotAI
 * ModuleWingCommander
@@ -46,6 +47,8 @@ weaponType
 * ballistic
 * laser
 
+###ModuleECMJammer
+* jammerStrength
 ### Ammo
 
 penetration
