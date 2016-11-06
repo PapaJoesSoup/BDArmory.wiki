@@ -1,6 +1,6 @@
 Starting some documentation around part modules / configs - scratch notes for now - Gomker
 
-### Module Reference
+## Module Reference
 
 * ModuleWeapon
 * ModuleTurret
@@ -15,6 +15,40 @@ Starting some documentation around part modules / configs - scratch notes for no
 * CFEnable - Ammunition
 * BDACategoryModule - Dummy module to help with categorizing parts
 
+## Part Configuration
+
+### ModuleWeapon
 turretID 
 - 0/1 : Distinguishing turrets somehow, researching
+
+airDetonation
+airDetonationTiming
+maxHeat
+heatPerShot
+heatLoss
+shellScale
+bulletDrop
+hasRecoil
+onlyFireRange
+bulletMass
+bulletVelocity
+
+maxDeviation
+maxEffectiveDistance
+maxTargetingRange
+
+cannonShellPower
+cannonShellHeat
+cannonShellRadius
+
+weaponType
+-cannon
+-ballistic
+-laser
+
+### Ammo
+
+penetration
+
+
 
