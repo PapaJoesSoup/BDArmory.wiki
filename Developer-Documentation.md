@@ -42,6 +42,10 @@ turretID
 * cannonShellHeat
 * cannonShellRadius
 
+* blastRadius
+* blastPower
+* blastHeat
+
 weaponType
 * cannon
 * ballistic
