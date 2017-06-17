@@ -23,3 +23,22 @@ Shell density  found in the resource definition for the ammo type
 The fired shell/projectile mass should be a percentage of  total shell density, which in the case of the above is (taken from official data)
 
 `bulletMass = 6.55e-3 /// 6.53kg`
+
+### Example Bullet Config
+
+	BULLET
+ 	 {
+        	name = 7.7x56mmBullet  
+		positiveCoefficient = 0.2
+	
+		penetration
+		{
+	          key = 0 12
+		  key = 10 11
+		  key = 100 7
+		  key = 500 6
+		  key = 1000 4
+		  key = 1500 3
+		  key = 2000 2
+		}
+	}
