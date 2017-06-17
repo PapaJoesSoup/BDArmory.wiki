@@ -1,3 +1,3 @@
 # Armor
 
-![](http://imgur.com/6hMeayZ)
+![](http://i.imgur.com/6hMeayZ.png)
