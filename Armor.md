@@ -9,3 +9,9 @@
 	  outerArmorThickness = 150
 	  ExplodeMode = Never
      }
+
+### Dynamic Explosive 
+Adds a chance to explode on penetration, usually used on fuel tanks. MM Config enables for Squad stock tanks
+
+    ExplodeMode = Dynamic
+
