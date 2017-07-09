@@ -39,8 +39,8 @@
 | targetingType             |               |       |
 |  							| Radar         |       |
 |                           | Heat          |       |
-|                           | Laser         |       |
-|                           | gps           |       |
+|                           | Laser         | not available for Terminal      |
+|                           | gps           | not available for Terminal      |
 |                           | antirad       |       |          
 | terminalGuidanceType      | Same as above targeting types, used in final phase of flight |       |
 | terminalManeuvering       | true/false    | triggers terminalGuidanceType       |
@@ -58,6 +58,7 @@
 | blastRadius               |               |       |
 | blastPower                |               |       |
 | agmDescentRatio           |               |       |
-| radarLOAL					|               |       |
+| radarLOAL					| Radar Lock After Launch  |       |
+| DetonationDistance        | Detonates missile before impact, 0 overrides check  |       |
 
 
