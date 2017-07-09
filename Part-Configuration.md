@@ -27,8 +27,14 @@
 |                           |laser          |       |
 
 
-| MissileLauncher / MissileBase|               |       |
+| MissileLauncher / MissileBase|            |       |
 | ------------------------- |-------------  | ----- |
+| missileType               |               |       |
+|                           | missile       |       |
+|                           | bomb          |       |
+|                           | torpedo       |Only Targets SLW(Surface/Splashed or underwater)|
+|                           | depthcharge   |Only Targets SLW(Surface/Splashed or underwater)|
+|                           |               |       |
 | homingType                |               |       |
 |                           | AAMLead       |       |
 |                           | AAMPure       |       |
@@ -61,4 +67,21 @@
 | radarLOAL					| Radar Lock After Launch  |       |
 | DetonationDistance        | Detonates missile before impact, 0 overrides check  |       |
 
+| ModuleRadar               |               |       |
+| ------------------------- |-------------  | ----- |
+| scanRotationSpeed         |               |       |
+| showDirectionWhileScan    |               |       |
+| minSignalThreshold        |               |       |
+| canLock                   |               |       |
+| canRecieveData            |               |       |
+| canTrackWhileScan         |               |       |
+| rwrThreatType             |               |       |
+|                           | SAM = 0       |       |
+|                           | Fighter = 1   |       |
+|                           | AWACS = 2     |       |
+|                           | MissileLaunch = 3|    |
+|                           | MissileLock = 4|      |
+|                           | Detection = 5 |       |
+|                           | Sonar = 6     |       |
+|                           | Torpedo = 7   |       |
 
