@@ -56,6 +56,7 @@
 | thrust                    |               |       |
 | cruiseThrust              |               |       |
 | cruiseDelay               |               |       |
+| cruiseAltitude            |               |       |
 | boostTime                 |               |       |
 | maxTorque                 |               |       |
 | maxAoA                    |               |       |
