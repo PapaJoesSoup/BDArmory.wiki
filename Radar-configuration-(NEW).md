@@ -15,7 +15,7 @@ To achieve this, we are to introduce a number of changes to the current radar im
 + Range and sensitivity will become a thing. While sensitivity actually is already a thing, the fields "minSignalThreshold" and "minLockedSignalThreshold" and their (somewhat) arbitrary values seem to be little understood, making it difficult to balance a radar part to actually behave different from others. These fields are now deprecated and are replaced with a **FloatCurve**, which defines the exact ranges at which a radar can detect and/or lock/track a specific size of cross section. Discussed in detail below.
 + There is a new guideline how to setup ECM jammers which behave either as traditional "lock-breaking jammers" (break radar locks, but increase(!) your detectability while in use), or as "radar absorbent material" which simply reduce a craft's overall cross section (basically a "misuse" of ECM jammers to achieve stealth effect. While this feature has been in BDA ever since, it was not really documented yet.)
 + To aid a player in designing his craft for stealth, and to evaluate how it is detected/tracked by different radars, a new in-editor plugin window provides a static cross section analysis with visual feedback.
-+ finally, some changes to active radar homing missile, chaff and ECM to balance it in this overall scheme.
++ finally, some changes to active radar homing missiles, chaff and ECM to balance it in this overall scheme.
 
 ### Defining a radar's range and performance characteristics
 The previously used fields *minSignalThreshold* and *minLockedSignalThreshold* are now **deprecated**.
