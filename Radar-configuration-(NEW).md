@@ -33,7 +33,7 @@ Legacy parts not yet updated are detected during loading and a warning is writte
 >**What is a FloatCurve?**
 >If you dont know about FloatCurves yet, read here: [KSP/Unity FloatCurves](http://forum.kerbalspaceprogram.com/index.php?/topic/84201-info-ksp-floatcurves-and-you-the-magic-of-tangents/)
 >
->**How do I know how my FloatCurve look like?**
+>**How do I know how my FloatCurve looks like?**
 >We suggest you use ths tool to visualise and design floatcurves right inside KSP: [Amazing Curve Editor by Sarbian](http://forum.kerbalspaceprogram.com/index.php?/topic/112317-12x-amazing-curve-editor-111-dec-20th/)
 >
 
@@ -143,7 +143,7 @@ These fields are:
 +   Previous BDA versions defaulted to 40km max range for radar and engagement ranges. Many weapons (esp. missiles) are configured with this in mind.
 +   A stock install of **PhysicsRangeExtender** sets the maximum aereal physics load distance to 100km. Thus, defining a radar range of 200km wont do anything.
 
-3. We highly encourage you to consider providing also configurations to support **RBDA** (Realistic BDA), which is designed to work in RSS install with much higher physics load ranges, and **realistic parameters for all weapons and parts**. Thus, you might just use realistic radar ranges as found in wikipedia or other sources.
+3. We highly encourage you to consider providing also configurations to support **RBDA** (Realistic BDA), which is designed to work in a RSS install with much higher physics load ranges, and **realistic parameters for all weapons and parts**. Thus, you might just use realistic radar ranges as found in wikipedia or other sources.
 Whether you distribute these configs as separate configs, or MM patches, we dont have a clear recommendation yet. (**TBD BDA-Team**)
 
 4. Since the current SONAR system also uses the RADAR system, all of the above also applies to sonar parts.
