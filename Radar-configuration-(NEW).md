@@ -74,7 +74,7 @@ FloatCurves of the BDA TWS locking radar:
                     key = 30 50
         }
 
-For more example please refer to our part config.
+For more example please refer to our part configs.
 
 ### Other fields to define a radar's capabilities and performance
 Of course there is more to balance a radar's capabilities and performance than just the FloatCurves.
