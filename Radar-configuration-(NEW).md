@@ -90,8 +90,7 @@ The value is to be interpreted as the **radar's effectiveness when performing a 
 > 
 > High values (closer to one) = radar is **more effective**. E.g. a value of 0.9 means that in the most extreme case (90° look-down) the radar is still 90% as effective (=10% loss in rcs resolution).
 
-[*todo: picture explaining ground clutter formula & effect*]
-
+![ground clutter factor explained](https://github.com/TheDogKSP/BDArmory/blob/master/look-down.png)
 
 All other (pre-)existing fields are still valid and necessary.
 Our example part configs have been enhanced to include all these fields and also show their default values.
