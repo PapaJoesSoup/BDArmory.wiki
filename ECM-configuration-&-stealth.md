@@ -143,3 +143,9 @@ We advise you to add them only to parts which will be present on a craft only on
 >Good candidates are:
 >- Fighter cockpits (such as the BDA Mk22)
 >- Hulls (for maritime parts)
+
+> *Note on Romulan cloaking device technology:
+>
+> Sorry, it is not intended to simulate this here. Yes, you can set the `rcsReductionFactor` to zero (or a small value like 0.001.
+>
+> No, it won't have the desired effect. **There is a hard-coded limit of how much a base rcs signature can be reduced. You cannot make a craft smaller than 15% of its unmodified signature.** This is intentional.
