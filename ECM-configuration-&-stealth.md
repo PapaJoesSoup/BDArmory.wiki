@@ -74,6 +74,9 @@ Note that this affects only detection - if the radar already has a tracking lock
 ![](https://raw.githubusercontent.com/TheDogKSP/BDArmory/master/ecm_jamming_1.png)
 ![](https://raw.githubusercontent.com/TheDogKSP/BDArmory/master/ecm_jamming_2.png)
 
+For a demonstration of these ECM jammer effects in-game refer to this video:
+[BDA ECM Jammer demonstration](https://youtu.be/drjF55F_DKY)
+
 
 > Note on **stacking effectiveness** of multiple jammers on the same craft:
 > While multiple ECM jammers *can be stacked* on the same craft, **there is no linear increase** in effectiveness.
