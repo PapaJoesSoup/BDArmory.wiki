@@ -85,4 +85,4 @@
 |                           | Detection = 5 |       |
 |                           | Sonar = 6     |       |
 |                           | Torpedo = 7   |       |
-
+Also see page "[Radar configuration (NEW)](https://github.com/PapaJoesSoup/BDArmory/wiki/Radar-configuration-(NEW))" for more detailed information about the upcoming new radar system.
