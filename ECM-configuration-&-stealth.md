@@ -133,6 +133,8 @@ Example configuration of the BDA Mk22 (F-22 raptor) cockpit (done via *ModuleMan
 Adding this cockpit to an existing craft with a base rcs of 15 m^2 will reduce its final rcs down to **15 x 0.65 = 9.75** m^2.
 
 
+**How-to / advice section**
+
 > As you can see from this patch, for balancing purpose this cockpit has been drastically increased in cost (relevant for career mode only) and been given lowered values in durability (`maxTemp `and `skinMaxTemp` values). We advise you to also consider making stealth coated parts suffer some disadvantages in other areas, and not be flat out superior to non-coated parts.
 
 > **Urgend advice:**
