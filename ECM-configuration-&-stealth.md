@@ -137,7 +137,7 @@ Adding this cockpit to an existing craft with a base rcs of 15 m^2 will reduce i
 
 > As you can see from this patch, for balancing purpose this cockpit has been drastically increased in cost (relevant for career mode only) and been given lowered values in durability (`maxTemp `and `skinMaxTemp` values). We advise you to also consider making stealth coated parts suffer some disadvantages in other areas, and not be flat out superior to non-coated parts.
 
-> **Urgend advice:**
+> **Urgent advice:**
 This stealth factor applies to the whole craft overall. There should only ever be one (1) stealth coated module present on a craft.
 
 >Thus, **DO NOT EVER add such a stealth ecm module to structural or utility parts!**
