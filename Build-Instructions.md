@@ -1,6 +1,7 @@
 Currently the code should work with Visual Studio 2015 or 2017. 
 See the following documentation on configuring your environment for [Debug](https://forum.kerbalspaceprogram.com/index.php?/topic/102909-ksp-plugin-debugging-and-profiling-for-visual-studio-and-monodevelop-on-all-os/)
 
+Note for debug Unity version for KSP is `5.5.0f3`
 
 ### LocalDev Configuration
 
