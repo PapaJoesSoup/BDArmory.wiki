@@ -7,7 +7,10 @@ See the following documentation on configuring your environment for [Debug](http
 * Locate the folder `\BDArmory\BDArmory\LocalDev` in your local path
 * Edit the text files with the local paths
 
-The Following Pre and Post build code is currently in the project
+***
+
+## The Following Pre and Post build code is currently in the project
+
 ### Pre-Build
 This will copy the appropriate KSP DLL's from the paths specified in the `LocalDev` folder 
 
@@ -29,7 +32,7 @@ This will copy the appropriate KSP DLL's from the paths specified in the `LocalD
 
 	@echo KSP API references copying complete!
 
-### Post Build
+### Post-Build
 Will build and zip up for distribution
 
 	@echo $(Targetname)
