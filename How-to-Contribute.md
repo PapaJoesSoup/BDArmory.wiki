@@ -9,8 +9,8 @@ The BDA Team uses a Fork / Branch Workflow. If you would like to contribute to t
 ### Branches
 * `master` - "production" branch, the latest release
 * `support` - used for bug fixes in between releases
-* `dev` - where a majority of development work is done, merges from `feature_` branches are merged here
-* `feature_<feature description>` -  It is preferred that any major changes use have thier own separate branch
+* `dev` - where a majority of development work is done, finished code from `feature_xxx` branches are merged here
+* `feature_<feature description>` -  It is preferred that any major changes use have their own separate branch. This should be a branch from `dev`
 
 ### Pull Requests
 * We only accept Pull Request to the `dev` branch
